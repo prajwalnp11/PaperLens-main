@@ -1,0 +1,7 @@
+streamlit>=1.50
+pymupdf
+sentence-transformers
+qdrant-client>=1.12
+groq
+python-dotenv
+pytest
